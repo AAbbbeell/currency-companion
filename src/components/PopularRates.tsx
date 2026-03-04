@@ -39,3 +39,4 @@ export function PopularRates({ base, rates }: PopularRatesProps) {
     </div>
   );
 }
+
