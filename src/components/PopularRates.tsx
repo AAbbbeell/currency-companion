@@ -5,7 +5,7 @@ interface PopularRatesProps {
   rates: Record<string, number>;
 }
 
-const POPULAR = ["USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF", "CNY"];
+const POPULAR = ["NGN", "USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF", "CNY"];
 
 export function PopularRates({ base, rates }: PopularRatesProps) {
   const display = POPULAR.filter((c) => c !== base).slice(0, 6);
