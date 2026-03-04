@@ -43,9 +43,9 @@ export default function CurrencyConverter() {
         <div className="container mx-auto flex items-center justify-between px-4 py-4 max-w-3xl">
           <div className="flex items-center gap-2">
             <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-display font-bold text-sm">CX</span>
+              <span className="text-primary-foreground font-display font-bold text-sm">AB</span>
             </div>
-            <h1 className="font-display font-bold text-lg text-foreground">CurrencyX</h1>
+            <h1 className="font-display font-bold text-lg text-foreground">AB Converter</h1>
           </div>
           <Button
             variant="ghost"
@@ -152,6 +152,15 @@ export default function CurrencyConverter() {
           </button>
         </div>
       </main>
+
+      {/* Footer */}
+      <footer className="border-t border-border/50 mt-auto">
+        <div className="container mx-auto px-4 py-6 max-w-3xl">
+          <p className="text-center text-sm text-muted-foreground">
+            © {new Date().getFullYear()} AB Converter. All rights reserved.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }

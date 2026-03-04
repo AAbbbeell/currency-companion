@@ -7,6 +7,43 @@ interface AmountInputProps {
 }
 
 export function AmountInput({ value, onChange, symbol }: AmountInputProps) {
+  // Format the display value with commas
+  const formatWithCommas = (val: string) => {
+    if (!val) return "";
+    
+    // Handle decimal point at the end (while typing)
+    const endsWithDot = val.endsWith(".");
+    
+    // Split into integer and decimal parts
+    const parts = val.split(".");
+    const integerPart = parts[0];
+    const decimalPart = parts[1];
+    
+    // Format integer part with commas
+    const formattedInteger = integerPart.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    
+    // Reconstruct the number
+    if (endsWithDot) {
+      return formattedInteger + ".";
+    } else if (decimalPart !== undefined) {
+      return formattedInteger + "." + decimalPart;
+    }
+    return formattedInteger;
+  };
+
+  // Handle input changes
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const raw = e.target.value.replace(/,/g, ""); // Remove existing commas
+    
+    // Allow empty string, digits, and one decimal point
+    if (raw === "" || /^\d*\.?\d*$/.test(raw)) {
+      onChange(raw);
+    }
+  };
+
+  // Display value with commas
+  const displayValue = value ? formatWithCommas(value) : "";
+
   return (
     <div className="space-y-2">
       <label className="text-xs font-medium tracking-wider uppercase text-muted-foreground">
@@ -17,12 +54,11 @@ export function AmountInput({ value, onChange, symbol }: AmountInputProps) {
           {symbol}
         </span>
         <input
-          type="number"
+          type="text"
           inputMode="decimal"
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
+          value={displayValue}
+          onChange={handleChange}
           placeholder="0.00"
-          min="0"
           className={cn(
             "w-full rounded-lg border border-input bg-surface-elevated px-4 py-3 pl-10",
             "text-lg font-display font-semibold text-foreground",
