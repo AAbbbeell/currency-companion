@@ -19,7 +19,7 @@ A modern, fast, and user-friendly currency converter application built with Reac
 
 ## 🚀 Live Demo
 
-Visit the live application: [https://yourdomain.com](https://yourdomain.com)
+Visit the live application: [https://ab-converter.vercel.app/](https://ab-converter.vercel.app/)
 
 ## 🛠️ Technologies Used
 
