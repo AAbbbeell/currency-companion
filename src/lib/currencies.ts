@@ -16,6 +16,7 @@ export const currencies: Currency[] = [
   { code: "CNY", name: "Chinese Yuan", flag: "🇨🇳", symbol: "¥" },
   { code: "INR", name: "Indian Rupee", flag: "🇮🇳", symbol: "₹" },
   { code: "MXN", name: "Mexican Peso", flag: "🇲🇽", symbol: "$" },
+  { code: "NGN", name: "Nigerian Naira", flag: "🇳🇬", symbol: "₦" },
   { code: "BRL", name: "Brazilian Real", flag: "🇧🇷", symbol: "R$" },
   { code: "KRW", name: "South Korean Won", flag: "🇰🇷", symbol: "₩" },
   { code: "SGD", name: "Singapore Dollar", flag: "🇸🇬", symbol: "S$" },

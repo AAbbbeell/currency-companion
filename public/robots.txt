@@ -3,7 +3,7 @@ Allow: /
 Disallow: /api/
 
 # Sitemap
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://ab-converter.vercel.app/sitemap.xml
 
 # Crawl-delay
 Crawl-delay: 1
