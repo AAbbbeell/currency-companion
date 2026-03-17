@@ -288,5 +288,3 @@ Project Link: [https://github.com/yourusername/currency-companion](https://githu
 - [ ] API rate comparison
 
 ---
-
-Made with ❤️ using React + TypeScript + Tailwind CSS
